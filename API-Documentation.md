@@ -3,10 +3,10 @@ Declare and Initialize MediaPicker.
 #### Java
 ```java
 ArrayList<String> docs = new ArrayList<>();
-docs.add(DocConstants.DocTypes.PDF);
-docs.add(DocConstants.DocTypes.MS_POWERPOINT);
-docs.add(DocConstants.DocTypes.MS_EXCEL);
-docs.add(DocConstants.DocTypes.TEXT);
+docs.add(DocPicker.DocTypes.PDF);
+docs.add(DocPicker.DocTypes.MS_POWERPOINT);
+docs.add(DocPicker.DocTypes.MS_EXCEL);
+docs.add(DocPicker.DocTypes.TEXT);
 
 
 DocPickerConfig pickerConfig = new DocPickerConfig()
@@ -37,11 +37,11 @@ DocPicker.with(this)
 #### Kotlin
 ```kotlin
 val docs = arrayListOf<String>(
-    DocConstants.DocTypes.PDF,
-    DocConstants.DocTypes.MS_WORD,
-    DocConstants.DocTypes.MS_POWERPOINT,
-    DocConstants.DocTypes.MS_EXCEL,
-    DocConstants.DocTypes.TEXT)
+    DocPicker.DocTypes.PDF,
+    DocPicker.DocTypes.MS_WORD,
+    DocPicker.DocTypes.MS_POWERPOINT,
+    DocPicker.DocTypes.MS_EXCEL,
+    DocPicker.DocTypes.TEXT)
 
 val pickerConfig = DocPickerConfig()
     .setShowConfirmationDialog(true)
@@ -70,10 +70,10 @@ eg.
 ```java
 //Pick single file with confirmation dialog and set extentions arguments
 ArrayList<String> docs = new ArrayList<String>();
-docs.add(DocConstants.DocTypes.PDF);
-docs.add(DocConstants.DocTypes.MS_POWERPOINT);
-docs.add(DocConstants.DocTypes.MS_EXCEL);
-docs.add(DocConstants.DocTypes.TEXT);
+docs.add(DocPicker.DocTypes.PDF);
+docs.add(DocPicker.DocTypes.MS_POWERPOINT);
+docs.add(DocPicker.DocTypes.MS_EXCEL);
+docs.add(DocPicker.DocTypes.TEXT);
 
 
 DocPickerConfig pickerConfig = new DocPickerConfig()
