@@ -6,7 +6,7 @@ Step 1: Add the dependency
 dependencies {
     ...
     /*Doc picker */
-    implementation 'com.greentoad.turtlebody:doc-picker:1.0.0'
+    implementation 'com.greentoad.turtlebody.docpicker:doc-picker:1.0.1'
 
     /*for rxjava support*/
     implementation 'io.reactivex.rxjava2:rxjava:2.2.5'
