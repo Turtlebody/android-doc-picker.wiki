@@ -1,4 +1,4 @@
-Declare and Initialize MediaPicker.
+Declare and Initialize DocPicker.
 
 #### Java
 ```java
@@ -10,7 +10,7 @@ docs.add(DocPicker.DocTypes.TEXT);
 
 
 DocPickerConfig pickerConfig = new DocPickerConfig()
-        .setAllowMultiImages(false)
+        .setAllowMultiSelection(false)
         .setShowConfirmationDialog(true)
         .setExtArgs(docs);
 
